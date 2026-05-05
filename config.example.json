@@ -1,0 +1,28 @@
+{
+  "onyx": {
+    "url": "http://localhost:3000",
+    "apiKey": "your-onyx-api-key-here",
+    "personaId": 0
+  },
+  "zalo": {
+    "credentialsPath": "~/.onyx-zalo-bot/credentials/default.json",
+    "proxy": null
+  },
+  "access": {
+    "dmPolicy": "allowlist",
+    "groupPolicy": "allowlist",
+    "allowFrom": ["Nguyễn Văn A", "0987654321"],
+    "denyFrom": [],
+    "allowGroups": ["Nhóm Phòng Kỹ Thuật"],
+    "denyGroups": []
+  },
+  "behavior": {
+    "maxMessageLength": 2000,
+    "sessionTTLMinutes": 60,
+    "typingIndicator": false,
+    "mentionRequired": true,
+    "mentionKeywords": ["@bot", "@onyx", "@hỏi"],
+    "errorMessage": "❌ Có lỗi xảy ra, vui lòng thử lại sau.",
+    "notFoundMessage": "🤔 Tôi không tìm thấy thông tin liên quan. Hãy thử câu hỏi khác."
+  }
+}

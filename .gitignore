@@ -1,0 +1,22 @@
+node_modules/
+dist/
+
+# ─── Dữ liệu runtime (KHÔNG commit) ─────────────────────────────────────────
+data/
+*.log
+qr.png
+apikey_result.txt
+dbout.txt
+
+# ─── Thông tin bảo mật (KHÔNG commit) ────────────────────────────────────────
+.env
+config.json
+**/credentials/
+**/sessions.json
+**/pairing.json
+
+# ─── OS & Editor ─────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
